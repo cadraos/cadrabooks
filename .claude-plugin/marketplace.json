@@ -1,0 +1,17 @@
+{
+  "name": "cadrabooks",
+  "owner": {
+    "name": "CadraOS"
+  },
+  "metadata": {
+    "description": "CadraBooks accounting skills and MCP server for Claude Code, Codex and the Cadra copilot."
+  },
+  "plugins": [
+    {
+      "name": "cadrabooks",
+      "source": "./plugins/cadrabooks",
+      "description": "CadraBooks accounting assistant: module skills (journals, invoices and bills, contacts, bank reconciliation, reports, consolidation, settings) and the CadraBooks MCP server.",
+      "category": "finance"
+    }
+  ]
+}

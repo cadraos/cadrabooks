@@ -1,0 +1,16 @@
+{
+  "name": "cadrabooks",
+  "version": "0.1.0",
+  "description": "CadraBooks accounting assistant skills and MCP server.",
+  "author": {
+    "name": "CadraOS"
+  },
+  "homepage": "https://github.com/cadraos/cadrabooks",
+  "repository": "https://github.com/cadraos/cadrabooks",
+  "license": "MIT",
+  "keywords": [
+    "accounting",
+    "bookkeeping",
+    "cadrabooks"
+  ]
+}
