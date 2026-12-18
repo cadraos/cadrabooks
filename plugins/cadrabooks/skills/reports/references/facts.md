@@ -4,6 +4,7 @@
 |---|---|---|
 | captured time | get_report_snapshot | These figures are frozen as of the capture time. |
 | empty rows | report tools | No activity in this period for this entity. |
+| derived figures (sum, difference, subtotal) | run_tools_script return value | A figure the script computes and returns is a returned figure; arithmetic written only in the reply is not. Adding decimals in JavaScript can return 0.30000000000000004; Number(x.toFixed(2)) returns 0.3. |
 
 ## Accounts behind a profit and loss line
 

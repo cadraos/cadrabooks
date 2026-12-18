@@ -7,3 +7,4 @@
 | needs_confirm | apply_recode (in-app) | Waiting for the person to tap the card. |
 | code, name, type, debit_base, credit_base, net_base per account; totals_by_type (type, accounts, debit_base, credit_base, net_base); totals across all accounts | get_balances | Period movement in base currency, as returned. totals.net_base across all accounts is 0 in a balanced ledger. |
 | bank balance movement between two dates | get_balances (from, to) totals_by_type, type BANK, net_base | The movement of all bank accounts for that period, as returned; a difference of two trial balances is not a returned figure. |
+| derived figures (sum, difference, subtotal) | run_tools_script return value | A figure the script computes and returns is a returned figure; arithmetic written only in the reply is not. Adding decimals in JavaScript can return 0.30000000000000004; Number(x.toFixed(2)) returns 0.3. |
