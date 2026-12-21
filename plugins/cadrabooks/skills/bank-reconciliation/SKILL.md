@@ -8,7 +8,7 @@ description: Use for bank accounts, importing a bank statement, and matching sta
 Lines never post to the ledger from here. You suggest; the person reconciles.
 
 ## Tools
-`list_bank_accounts`, `get_reconcile_summary`, `list_reconcile_candidates`, `suggest_bank_matches`, `import_bank_statement`. Load deferred tools with get_tool_info, then call_tool.
+`list_bank_accounts`, `get_reconcile_summary`, `list_reconcile_candidates`, `suggest_bank_matches`, `import_bank_statement`.
 
 ## Steps
 1. list_bank_accounts to get the bank account id.
@@ -22,4 +22,4 @@ Lines never post to the ledger from here. You suggest; the person reconciles.
 - Suggestions are suggestions; say how sure and why.
 - Confirm tools (in-app): the result is a needs_confirm card that stays open until the person taps it; nothing changes before. Over MCP the call returns the operation's own result; a recode plan is approved by link in CadraBooks.
 
-Cases and result wording: references/cases.md, references/facts.md.
+Result wording and worked cases: references/facts.md, references/cases.md; read them in the step of your first script.

@@ -8,7 +8,7 @@ description: Use for sales invoices, supplier bills, items and expense claims: f
 Drafts only. Approval and posting belong to a person in CadraBooks.
 
 ## Tools
-`list_invoices`, `get_invoice`, `create_invoice`, `update_invoice`, `submit_invoice`, `list_bills`, `get_bill`, `create_bill`, `update_bill`, `submit_bill`, `list_items`, `get_item`, `get_contact`, `list_tax_rates`, `list_expense_claims`, `get_expense_claim`, `create_expense_claim`, `add_expense_claim_line`, `update_expense_claim_line`, `remove_expense_claim_line`, `submit_expense_claim`, `read_expense_receipt`, `get_expense_settings`. Load deferred tools with get_tool_info, then call_tool.
+`list_invoices`, `get_invoice`, `create_invoice`, `update_invoice`, `submit_invoice`, `list_bills`, `get_bill`, `create_bill`, `update_bill`, `submit_bill`, `list_items`, `get_item`, `get_contact`, `list_tax_rates`, `list_expense_claims`, `get_expense_claim`, `create_expense_claim`, `add_expense_claim_line`, `update_expense_claim_line`, `remove_expense_claim_line`, `submit_expense_claim`, `read_expense_receipt`, `get_expense_settings`.
 
 ## Steps
 1. Resolve the contact with get_contact so defaults (account, tax rate, due terms) apply.
@@ -23,4 +23,4 @@ Drafts only. Approval and posting belong to a person in CadraBooks.
 - Amounts are decimal strings in the document currency.
 - Confirm tools (in-app): the result is a needs_confirm card that stays open until the person taps it; nothing changes before. Over MCP the call returns the operation's own result; a recode plan is approved by link in CadraBooks.
 
-Cases and result wording: references/cases.md, references/facts.md.
+Result wording and worked cases: references/facts.md, references/cases.md; read them in the step of your first script.

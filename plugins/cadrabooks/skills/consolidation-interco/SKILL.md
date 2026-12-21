@@ -8,7 +8,7 @@ description: Use to explain multi-entity structure, group currency translation a
 Explain and look up. A chat covers one entity; group figures are for the person to run in CadraBooks.
 
 ## Tools
-`list_entities`, `get_entity`, `list_currencies`, `list_fx_rates`, `get_trial_balance`, `get_balances`. Load deferred tools with get_tool_info, then call_tool.
+`list_entities`, `get_entity`, `list_currencies`, `list_fx_rates`, `get_trial_balance`, `get_balances`.
 
 ## Steps
 1. list_entities shows the entities the person may use and their currencies; get_entity gives functional currency and fiscal year end.
@@ -20,4 +20,4 @@ Explain and look up. A chat covers one entity; group figures are for the person 
 - Data tools stay inside the conversation entity; do not try to read another one.
 - Never post or draft eliminations.
 
-Cases and result wording: references/cases.md, references/facts.md.
+Result wording and worked cases: references/facts.md, references/cases.md; read them in the step of your first script.

@@ -8,7 +8,7 @@ description: Use for general ledger questions and manual journals: find accounts
 A person posts; you draft. Every number comes from a tool.
 
 ## Tools
-`list_accounts`, `get_account`, `get_balances`, `list_manual_journals`, `get_manual_journal`, `list_journals`, `get_lock_dates`, `list_tracking_categories`, `list_tax_rates`, `list_currencies`, `list_fx_rates`, `create_draft_manual_journal`, `find_lines`, `plan_recode`, `apply_recode`. Load deferred tools with get_tool_info, then call_tool.
+`list_accounts`, `get_account`, `get_balances`, `list_manual_journals`, `get_manual_journal`, `list_journals`, `get_lock_dates`, `list_tracking_categories`, `list_tax_rates`, `list_currencies`, `list_fx_rates`, `create_draft_manual_journal`, `find_lines`, `plan_recode`, `apply_recode`.
 
 ## Steps
 1. Pick the entity (list_entities if unnamed); every call carries it.
@@ -23,4 +23,4 @@ A person posts; you draft. Every number comes from a tool.
 - A line the tools did not return is not a fact.
 - Confirm tools (in-app): the result is a needs_confirm card that stays open until the person taps it; nothing changes before. Over MCP the call returns the operation's own result; a recode plan is approved by link in CadraBooks.
 
-Cases and result wording: references/cases.md, references/facts.md.
+Result wording and worked cases: references/facts.md, references/cases.md; read them in the step of your first script.

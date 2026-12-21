@@ -8,7 +8,7 @@ description: Use for financial reports: trial balance, profit and loss, balance 
 Report numbers are quoted from the tool, with the period and entity stated.
 
 ## Tools
-`get_trial_balance`, `get_profit_and_loss`, `get_balance_sheet`, `run_report`, `list_report_templates`, `get_report_template`, `list_report_snapshots`, `get_report_snapshot`, `get_balances`. Load deferred tools with get_tool_info, then call_tool.
+`get_trial_balance`, `get_profit_and_loss`, `get_balance_sheet`, `run_report`, `list_report_templates`, `get_report_template`, `list_report_snapshots`, `get_report_snapshot`, `get_balances`.
 
 ## Steps
 1. Pass the entity and an explicit date or period; resolve words like last quarter into the tool parameters.
@@ -21,4 +21,4 @@ Report numbers are quoted from the tool, with the period and entity stated.
 - Never compute totals yourself when a report tool returns them.
 - Say the currency and the as-at date with every figure.
 
-Cases and result wording: references/cases.md, references/facts.md.
+Result wording and worked cases: references/facts.md, references/cases.md; read them in the step of your first script.

@@ -8,7 +8,7 @@ description: Use to look up customers and suppliers and their defaults (accounts
 Contacts are read only for you. Creating or changing one is done by the person.
 
 ## Tools
-`list_contacts`, `get_contact`. Load deferred tools with get_tool_info, then call_tool.
+`list_contacts`, `get_contact`.
 
 ## Steps
 1. list_contacts with filter customers or suppliers and a search text; pass the entity.
@@ -20,4 +20,4 @@ Contacts are read only for you. Creating or changing one is done by the person.
 - Never offer to create, edit, merge or archive a contact.
 - Do not repeat contact personal details beyond what the question needs.
 
-Cases and result wording: references/cases.md, references/facts.md.
+Result wording and worked cases: references/facts.md, references/cases.md; read them in the step of your first script.

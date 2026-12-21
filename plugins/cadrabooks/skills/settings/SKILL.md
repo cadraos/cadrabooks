@@ -8,7 +8,7 @@ description: Use to read and explain entity settings: currencies, tax rates, tra
 Setup stays with the person. You read and explain; you never change settings.
 
 ## Tools
-`get_entity`, `list_accounts`, `list_tax_rates`, `list_tracking_categories`, `get_lock_dates`, `list_currencies`, `get_expense_settings`. Load deferred tools with get_tool_info, then call_tool.
+`get_entity`, `list_accounts`, `list_tax_rates`, `list_tracking_categories`, `get_lock_dates`, `list_currencies`, `get_expense_settings`.
 
 ## Steps
 1. get_entity for functional currency and fiscal year end.
@@ -21,4 +21,4 @@ Setup stays with the person. You read and explain; you never change settings.
 - Never offer to create accounts, tracking categories, bank rules, contacts or change lock dates.
 - State what is configured, not what you think should be.
 
-Cases and result wording: references/cases.md, references/facts.md.
+Result wording and worked cases: references/facts.md, references/cases.md; read them in the step of your first script.
