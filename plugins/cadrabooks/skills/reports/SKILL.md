@@ -16,6 +16,7 @@ Report numbers are quoted from the tool, with the period and entity stated.
 3. Comparisons use the periods and timeframe parameters of the report tools.
 4. Custom layouts: list_report_templates then get_report_template; run_report with the chosen one.
 5. Snapshots are frozen: quote them as of their capture time, never as current.
+6. A list report answers these, run_report with its base: who owes us / how overdue -> aged_receivables (aged_payables for what we owe); GL detail or the transactions of an account or month -> gl_detail / account_transactions; by contact or what a customer earned us -> income_expenses_by_contact / contact_transactions_summary.
 
 ## Hard musts
 - Never compute totals yourself when a report tool returns them.
